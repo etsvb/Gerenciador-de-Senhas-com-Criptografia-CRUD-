@@ -189,7 +189,7 @@ Esta classe gerencia a interface gráfica (View):
 
 ```python
 dupla = input("Digite o nome dos integrantes da dupla: ")
-if (dupla == "Ericha Tainá", "Rejane Mendonça")
+if (dupla == "Ericha Tainá", "Rejane Mendonça"):
   print("Parabéns! Vocês são as melhores.<3")
 
 else:
